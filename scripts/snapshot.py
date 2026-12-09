@@ -184,15 +184,26 @@ def collect_keyless(now):
     # Route set proven on 9 Dec 2026 to thicken middle cohorts keyless:
     # deeper trending + per-DEX pages (new_pools alone can never reach
     # 1-30d pools — its keyless page-10 cap is still minutes old).
-    dex_pages = {"raydium": (1, 2, 3, 4, 5), "raydium-clmm": (1, 2, 3, 4),
-                 "orca": (1, 2, 3, 4), "pumpswap": (1, 2),
-                 "meteora-damm-v2": (1, 2, 3), "meteora": (1, 2),
-                 "meteora-dbc": (1,), "pancakeswap-v3-solana": (1,)}
+    dex_pages = {"raydium": (1, 2, 3, 4, 5, 6), "raydium-clmm": (1, 2, 3, 4, 5, 6),
+                 "orca": (1, 2, 3, 4, 5, 6), "pumpswap": (1, 2),
+                 "meteora-damm-v2": (1, 2, 3, 4), "meteora": (1, 2, 3),
+                 "meteora-dbc": (1,), "pancakeswap-v3-solana": (1,),
+                 "metadao": (1, 2), "moonshot": (1, 2)}
     plan = ([(f"{GT}/new_pools?page={p}", f"new_pools p{p}") for p in range(1, 11)]
             + [(f"{GT}/pools?page={p}", f"pools p{p}") for p in range(1, 11)]
-            + [(f"{GT}/trending_pools?page={p}", f"trending p{p}") for p in range(1, 9)]
+            + [(f"{GT}/trending_pools?page={p}", f"trending p{p}") for p in range(1, 11)]
             + [(f"{GT}/dexes/{d}/pools?page={p}", f"dex {d} p{p}")
                for d, pages in dex_pages.items() for p in pages])
+    # DEX discovery: page 1 of every other Solana DEX the API lists.
+    # The 9 Dec manual batches showed minor-venue listings carry much of
+    # the 7-30d cohort; without them a single run lands near n=44 there.
+    dex_data = fetch(f"{GT}/dexes", headers, "dexes list")
+    time.sleep(KEYLESS_SLEEP)
+    known = set(dex_pages) | {"pump-fun", "pumpswap"}
+    for item in (dex_data or {}).get("data", []):
+        dex_id = item.get("id")
+        if dex_id and dex_id not in known:
+            plan.append((f"{GT}/dexes/{dex_id}/pools?page=1", f"dex {dex_id} p1 (discovered)"))
     pools = {}
     for url, label in plan:
         data = fetch(url, headers, label)
@@ -228,6 +239,64 @@ def reread_tracked(now):
                              "volume_h24_usd": num((attr.get("volume_usd") or {}).get("h24"))})
     return {"status": "ok", "addresses": len(addresses), "returned": len(readings),
             "readings": readings}
+
+
+def tracked_summary(tracked):
+    """Paired decay summary vs the day-1 baseline reserves.
+
+    Paired = returned pools with reserve known at both readings. Reports
+    the paired share, a worst-case lower bound (every unpaired pool dead),
+    per-pool median ratios (all paired + >=$1k baseline floor), and the
+    TVL-weighted ratio — survivor-only medians alone would overstate
+    health, so coverage and bounds always travel with the headline.
+    """
+    readings = tracked.get("readings", [])
+    reserves = [r["reserve_in_usd"] for r in readings if r.get("reserve_in_usd") is not None]
+    out = {"addresses": tracked.get("addresses", 0),
+           "returned": tracked.get("returned", 0),
+           "not_returned": tracked.get("addresses", 0) - tracked.get("returned", 0),
+           "returned_zero_reserve": sum(1 for r in readings if r.get("reserve_in_usd") == 0),
+           "returned_median_reserve_usd": (round(statistics.median(reserves), 2) if reserves else None),
+           "returned_pct_ge_10000": (round(100.0 * sum(1 for r in reserves if r >= 10000)
+                                           / len(reserves), 1) if reserves else None),
+           "note": "Day-1 addresses re-read via /pools/multi each run; not_returned pools are "
+                   "absent from the API response and are never assumed to have zero reserve "
+                   "(the lower bound treats them as dead only as a worst-case bound). "
+                   "Full readings in data/archive/."}
+    base_file = DATA / "baseline-reserves.json"
+    if not base_file.exists():
+        return out
+    try:
+        baseline = json.loads(base_file.read_text())
+    except Exception:
+        return out
+    by_addr = {r["address"]: r.get("reserve_in_usd") for r in readings if r.get("address")}
+    paired = [(baseline[a], by_addr[a]) for a in baseline
+              if baseline[a] is not None and by_addr.get(a) is not None]
+    if not paired:
+        return out
+    ratios = [r / b for b, r in paired if b > 0]
+    floor = [r / b for b, r in paired if b >= 1000]
+    sb = sum(b for b, _ in paired)
+    sr = sum(r for _, r in paired)
+    lower_vals = [r for _, r in paired] + [0.0] * (out["addresses"] - len(paired))
+    share = lambda vals, t: round(100.0 * sum(1 for v in vals if v >= t) / len(vals), 1) if vals else None
+    out.update({
+        "paired_with_reserve": len(paired),
+        "collapsed_to_near_zero": sum(1 for b, r in paired if b >= 1000 and r < 1),
+        "median_reserve_ratio": round(statistics.median(ratios), 4) if ratios else None,
+        "median_ratio_n": len(ratios),
+        "median_ratio_floor_1000": round(statistics.median(floor), 4) if floor else None,
+        "median_ratio_floor_1000_n": len(floor),
+        "median_ratio_excluded_below_floor": len(ratios) - len(floor),
+        "tvl_weighted_ratio": round(sr / sb, 4) if sb else None,
+        "pct_down": round(100.0 * sum(1 for x in ratios if x < 1) / len(ratios), 1) if ratios else None,
+        "paired_pct_ge_10000": share([r for _, r in paired], 10000),
+        "paired_count_ge_10000": sum(1 for _, r in paired if r >= 10000),
+        "baseline_paired_pct_ge_10000": share([b for b, _ in paired], 10000),
+        "lower_bound_pct_ge_10000": share(lower_vals, 10000),
+    })
+    return out
 
 
 def main():
@@ -285,16 +354,7 @@ def main():
         "example_pools": [{"address": p["address"], "name": p["name"], "dex": p["dex"],
                            "reserve_in_usd": p["reserve_in_usd"], "age_hours": p["age_hours"]}
                           for p in examples],
-        "tracked_cohort": {"addresses": tracked.get("addresses", 0),
-                           "returned": tracked.get("returned", 0),
-                           "not_returned": tracked.get("addresses", 0) - tracked.get("returned", 0),
-                           "returned_median_reserve_usd": (round(statistics.median(tracked_reserves), 2)
-                                                           if tracked_reserves else None),
-                           "returned_pct_ge_10000": (round(100.0 * sum(1 for r in tracked_reserves if r >= 10000)
-                                                           / len(tracked_reserves), 1) if tracked_reserves else None),
-                           "note": "Day-1 addresses re-read via /pools/multi each run; "
-                                   "not_returned pools are absent from the API response and are "
-                                   "never assumed to have zero reserve. Full readings in data/archive/."},
+        "tracked_cohort": tracked_summary(tracked),
         "fetch_log": LOG,
     }
     DATA.mkdir(parents=True, exist_ok=True)

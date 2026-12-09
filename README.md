@@ -126,6 +126,7 @@ index.html                  static site (Survival, DEX, X-Ray, Methodology)
 style.css, app.js           vanilla front end, SVG charts, canvas receipt
 data/snapshot.json          latest snapshot the site renders
 data/baseline.json          immutable day-1 manifest (counts + address hash)
+data/baseline-reserves.json day-1 reserve per tracked address (decay pairing)
 data/tracked-addresses.json 200 day-1 addresses re-read every run
 data/archive/               dated raw snapshots (audit trail)
 scripts/snapshot.py         snapshot builder (megafilter + keyless fallback)
