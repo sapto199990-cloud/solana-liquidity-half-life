@@ -1,0 +1,1007 @@
+{
+ "status": "ok",
+ "addresses": 200,
+ "returned": 200,
+ "readings": [
+  {
+   "address": "8MdYfQEBMkjEwG5YuRzJuZaHY9V57VnMZVCcxoszKghX",
+   "reserve_in_usd": 1429.7633,
+   "volume_h24_usd": 118.7672856211
+  },
+  {
+   "address": "9BF8jgBant4pQT6CXNTYi6qTkaFsi5rHXfjhAddLJWv3",
+   "reserve_in_usd": 1384.9433,
+   "volume_h24_usd": 13.7805847234
+  },
+  {
+   "address": "CAyzxuzzp3u4R3oCy4v6mZyAnZ1TcFdafk3oBFTaXLc9",
+   "reserve_in_usd": 3090.5616,
+   "volume_h24_usd": 239.466160544
+  },
+  {
+   "address": "68PbRUaP9FRLfoeWaxU4m2N6KSFewYf4sQ2n8cAx5Soq",
+   "reserve_in_usd": 1489.003,
+   "volume_h24_usd": 1354.8995825298
+  },
+  {
+   "address": "419Jx8JKCKURFtmC9t7KpTvyMtiJA16pTz9XnDU1LHDS",
+   "reserve_in_usd": 1200.9692,
+   "volume_h24_usd": 217.862840286
+  },
+  {
+   "address": "FYpaoZ82do8ih7HJ16UodiymimE3nmJLyi835tC2fJZF",
+   "reserve_in_usd": 2808.0085,
+   "volume_h24_usd": 4026.2065728708
+  },
+  {
+   "address": "qBDTxEnsjyQ969eW6mZyWRxHdpGaRVbBbHRJijBmUAz",
+   "reserve_in_usd": 1385.1181,
+   "volume_h24_usd": 17.3141155074
+  },
+  {
+   "address": "EZ5drKBVuysn26MBn1nxNknFuaf1Ku1RGkPtE86BJrJW",
+   "reserve_in_usd": 1425.0316,
+   "volume_h24_usd": 2594.0830608827
+  },
+  {
+   "address": "7Cy5etoKUKERPxPg18K3PZuYeQhMKyDkQqKD6k7dE1tR",
+   "reserve_in_usd": 3254.1795,
+   "volume_h24_usd": 310.9358244538
+  },
+  {
+   "address": "DVeAroDsuSmH3TxHLgpxxuBRBitUH8WxjLnALara4YaA",
+   "reserve_in_usd": 4.264380934e-07,
+   "volume_h24_usd": 565581.707979088
+  },
+  {
+   "address": "GY8YJYphHczZrKwqwMi39w6FKCVbLn8wjYbPR6dcqEQu",
+   "reserve_in_usd": 1099.6311,
+   "volume_h24_usd": 8724.5765269362
+  },
+  {
+   "address": "EiRPmisgNMZuZzg2sY3PPXi8ntvZYABWyUGFpHum741f",
+   "reserve_in_usd": 97.8673,
+   "volume_h24_usd": 200.7304606753
+  },
+  {
+   "address": "8V8GseotrjtxWatfqHLoGfeoCeNMhDaW8W3sQZBTKGXR",
+   "reserve_in_usd": 1392.1095,
+   "volume_h24_usd": 4193.6137492278
+  },
+  {
+   "address": "4wyVBfkvg89Vu5pvHthy9EWuVm6kWEJHcPYM76WEnkEY",
+   "reserve_in_usd": 2070.9635,
+   "volume_h24_usd": 43.630323381
+  },
+  {
+   "address": "3HBjPhQyF4kwehAurqefZscr7y6KwfqRK5LozaRBRQRD",
+   "reserve_in_usd": 15792.1663,
+   "volume_h24_usd": 862.7581698086
+  },
+  {
+   "address": "7og9TVJ5WA1ZwfhyWccqFs6kWUABycpp9rfK1PL1xv4h",
+   "reserve_in_usd": 135.0841,
+   "volume_h24_usd": 1014.721411838
+  },
+  {
+   "address": "7vkUqZgiTABpR6nVuqMAeFqMpjPcdwEZ4MMCBdGAnByi",
+   "reserve_in_usd": 456.5207,
+   "volume_h24_usd": 48.3544929437
+  },
+  {
+   "address": "AR93Wjcv4Sf1RNoUhs6WcQYyx3YEBKC5pwvKNxF5iTXU",
+   "reserve_in_usd": 1392.0097,
+   "volume_h24_usd": 326.7527751381
+  },
+  {
+   "address": "4a3rwLdaUxGW68wnizdraoKnkU17vR5LKv3sbxiNxYXv",
+   "reserve_in_usd": 138.48,
+   "volume_h24_usd": 29.6244158733
+  },
+  {
+   "address": "66nqcnujhvCCrrpBPEhUTk48PJo7ingUFpc1AZrC9bQm",
+   "reserve_in_usd": 1389.9247,
+   "volume_h24_usd": 1248.3677821542
+  },
+  {
+   "address": "2ujtBWQhyiNQYw4WJjHEnbqKbaTZPVruFmBBnojp4C1K",
+   "reserve_in_usd": 72.1614,
+   "volume_h24_usd": 115.5421508141
+  },
+  {
+   "address": "9kFY2db2LveuAG68uzWp3dQnHkHnDyvdQAze1YJHxmex",
+   "reserve_in_usd": 1385.1555,
+   "volume_h24_usd": 4425.645424749
+  },
+  {
+   "address": "5zoeyNQxrqaqe6Yn3mwU7STYPUbXhPu4ywbiucncjpWo",
+   "reserve_in_usd": 0.0062,
+   "volume_h24_usd": 159315.917836718
+  },
+  {
+   "address": "5KM6AdzgJvPGHe8Ew9BcLQ6ivuP1ekXJoDAKeJWYt99e",
+   "reserve_in_usd": 1551.5762,
+   "volume_h24_usd": 2869.6181728299
+  },
+  {
+   "address": "C2ad3FxBgjew8TsbLk9bGc3bHNgDiAejbym6hJAHfCX8",
+   "reserve_in_usd": 9.434178475e-06,
+   "volume_h24_usd": 45130.412665154
+  },
+  {
+   "address": "8x3tUprnTYRd18njECcJKurypYYsgBmYx6rCzuWLKi6U",
+   "reserve_in_usd": 0.3933,
+   "volume_h24_usd": 1036.3939578684
+  },
+  {
+   "address": "5XHwssiMmToEyB2vC4CfwXjoBij5wMhhgpeaGbnSTNx1",
+   "reserve_in_usd": 4.7816,
+   "volume_h24_usd": 546.4700267877
+  },
+  {
+   "address": "E89ekuE1oa2swt2Rht8oVwTaqUHidby9yYuKicjtqrvC",
+   "reserve_in_usd": 0.9676,
+   "volume_h24_usd": 194.478921464
+  },
+  {
+   "address": "6xh5GNEWrp5TEjHL1DXHNLFPC3X3isUH9WvbbR2j4C6k",
+   "reserve_in_usd": 2562.2353,
+   "volume_h24_usd": 400.1705112242
+  },
+  {
+   "address": "CSg1p7jH7rcPFC1tjBYPweEL8H6s6N9AnZbqNRoJW8cV",
+   "reserve_in_usd": 1388.7511,
+   "volume_h24_usd": 173.2101510559
+  },
+  {
+   "address": "D5R2od7WvN2GwTSaaUegcxXra2q7Q9P4hp6jEJTATdEK",
+   "reserve_in_usd": 1386.4976,
+   "volume_h24_usd": 3.0046090804
+  },
+  {
+   "address": "7rVeJMFMPperV3oqCMT8pYhVFSnXN9chVcMqcaxza37k",
+   "reserve_in_usd": 0.0312,
+   "volume_h24_usd": 1179005.39498467
+  },
+  {
+   "address": "xC3xFTycro3vMNhwYRZAJZ8zBVTRvkg3A53a5LrHNnh",
+   "reserve_in_usd": 40.1569,
+   "volume_h24_usd": 66.4030410116
+  },
+  {
+   "address": "5PUPQdGWwo3phz7WLVjChb9bgwPbNdncUw1RvgojXc6n",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.005934929808
+  },
+  {
+   "address": "8pt84xQ6kK8wpKAUmBSeVZPHryDQDsfw7ZMPw9eL25Qf",
+   "reserve_in_usd": 1384.5126,
+   "volume_h24_usd": 3822.4964913358
+  },
+  {
+   "address": "BxsQTQysjjbfJqRmGqvzj4gHf23WPUtUiYAZ2WVSB1ff",
+   "reserve_in_usd": 0.643,
+   "volume_h24_usd": 18810.1093588877
+  },
+  {
+   "address": "DUj3stDpbxn57bgqMVTAY94hLkrN7K49UMM48XPKSAQt",
+   "reserve_in_usd": 1912.3894,
+   "volume_h24_usd": 107.2579341822
+  },
+  {
+   "address": "B8wZDBvCYPaRBK1fYtgWphAMXh7ruu4teuWS6a7erM7x",
+   "reserve_in_usd": 1134.3635,
+   "volume_h24_usd": 11.699775359
+  },
+  {
+   "address": "2Wnn5grK1q83WLg1ApktZWmFm9Jx2FzXrF2pfYfZKQW8",
+   "reserve_in_usd": 1489.003,
+   "volume_h24_usd": 1417.0766392545
+  },
+  {
+   "address": "2mEjXXbBiCpPVvoPDRJnufZUHx5z9JVvqZjju3EecU2b",
+   "reserve_in_usd": 1388.3891,
+   "volume_h24_usd": 343.7148202128
+  },
+  {
+   "address": "8icz8iy2CGuvk6SQPcyqcdeUsTYfLGFzLB6vXjhs1sTA",
+   "reserve_in_usd": 1211.6373,
+   "volume_h24_usd": 38.0226885916
+  },
+  {
+   "address": "kqm53bwLi3RDSuoEFutAjKB9awM7wAgBoXTx4D35hKc",
+   "reserve_in_usd": 72.5672,
+   "volume_h24_usd": 264.254486685
+  },
+  {
+   "address": "5y2e39uJ6X2A9SK8JiGH45WtKG6qwY2iS9TaQe5ugtRK",
+   "reserve_in_usd": 5828.2627,
+   "volume_h24_usd": 95.4433300044
+  },
+  {
+   "address": "GKdWbjA1He75C5KbwxEoEbJM9ZXm2t8DiUUDa4z3HYeD",
+   "reserve_in_usd": 4.4882,
+   "volume_h24_usd": 284.5148756539
+  },
+  {
+   "address": "8newn93SFj9qSV8TkwY9K9JYs6Zv71cg2K2SD5cWmSfj",
+   "reserve_in_usd": 3222.4185,
+   "volume_h24_usd": 20.0196432647
+  },
+  {
+   "address": "qj8haxqAaLgKVya3SgyiheeHhv8vkJxVTaa6q9CYM9X",
+   "reserve_in_usd": 1390.1369,
+   "volume_h24_usd": 345.4385355991
+  },
+  {
+   "address": "HJqagPajWajJ2D81mE58MN7dvJ9DtraUozpUojriqUC",
+   "reserve_in_usd": 278.2396,
+   "volume_h24_usd": 26.6461986312
+  },
+  {
+   "address": "AZBm8pW7fiiuKASdfd2f1rWeX2zY3ubsnEfSQefpN2NV",
+   "reserve_in_usd": 2578.6464,
+   "volume_h24_usd": 129.8576153853
+  },
+  {
+   "address": "2jGb5LS2WHQNPMQmsCpXN58PuMeysiSksFFYmFe2Cpt9",
+   "reserve_in_usd": 226.8215,
+   "volume_h24_usd": 2472.2981829426
+  },
+  {
+   "address": "28vEmjt9eFt2ysT4w49HunrpRxAvjZcZzqvzV2GuwoRR",
+   "reserve_in_usd": 0.00119618788450293,
+   "volume_h24_usd": 10615.8061448646
+  },
+  {
+   "address": "FvBoFRcyWbuvaJwpANMHpGf6GP9Rhb1h1Z7e1xwgW1k1",
+   "reserve_in_usd": 1557.1756,
+   "volume_h24_usd": 9.5272575438
+  },
+  {
+   "address": "DiQnJ1MgHmHCqhmnsUgP4rrLAtemq5mykLFz2w15XFn4",
+   "reserve_in_usd": 291.8979,
+   "volume_h24_usd": 24.8935658317
+  },
+  {
+   "address": "546rGpRMUb3htgcDHpt6PUAndRKs6TzHv3PMXSQA58ov",
+   "reserve_in_usd": 1384.7685,
+   "volume_h24_usd": 325.926066966
+  },
+  {
+   "address": "FJPDM93iHz5P13xkZmCQUrQgkQFDosHb3bHJfwvBeKmu",
+   "reserve_in_usd": 1384.2379,
+   "volume_h24_usd": 910.9023043333
+  },
+  {
+   "address": "CC1N4HZq7VHq78npiniw6b8GPVTKJ6x7WjGRw71gYXhC",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187338993
+  },
+  {
+   "address": "7jSvc9YJ2sYnTLdHasGk42z8Eqz3CA3e2myzm3SyLAsM",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187338993
+  },
+  {
+   "address": "GCujEHW8ekyCCEcBY32MTL2XN9sHuhdKiCNrz6JuHbt",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01186984209
+  },
+  {
+   "address": "HHbepBB5aixxHchj6ED6SJr9X2EsRwL3JWgZ8iYbrr3D",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01186984211
+  },
+  {
+   "address": "GBLr212k9RSdkRastt5w4YM5hSaLgrWHn6B3keqNCAge",
+   "reserve_in_usd": 115.4832,
+   "volume_h24_usd": 251.0516047045
+  },
+  {
+   "address": "9BpwiWS2q1RGg2PdgkXg6GMWo5mtyKVeVY7Bwyv8QUoB",
+   "reserve_in_usd": 1476.4747,
+   "volume_h24_usd": 255.9086513539
+  },
+  {
+   "address": "EthJzpSMRegkkubiHQdtZNRUYmpKR5Sq2QXy8N1mhrT2",
+   "reserve_in_usd": 446.7827,
+   "volume_h24_usd": 170.0467569412
+  },
+  {
+   "address": "BA2JmNJaJDdGnE4LmYtrQ5Uws8aAaEaAxoB71GQyRZtp",
+   "reserve_in_usd": 1406.2421,
+   "volume_h24_usd": 712.4989548825
+  },
+  {
+   "address": "9J61uCmWC11Hcwqap7VKYL4bEqrH3p4GzzEHSgjQ2MRQ",
+   "reserve_in_usd": 1388.7511,
+   "volume_h24_usd": 11.8723779858
+  },
+  {
+   "address": "GtFhipoaNhCudZuqva5JRWW77aWWMV9UEdmQozyNiRQX",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.0118742859
+  },
+  {
+   "address": "7YhNvYZVAiED9EftKng723H5FNCq7Ut3kAuXX9oVADUC",
+   "reserve_in_usd": 1384.2129,
+   "volume_h24_usd": 0.01187428638
+  },
+  {
+   "address": "CznvE1LXRV6ybeJH97zta6DDcwsfrW7eAGp7oNQqFKo6",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.0118742859
+  },
+  {
+   "address": "6ZJXo9DTCBV1X4NBVbb5wW7pMqRpihThq2cVaPEcKqaT",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187428637
+  },
+  {
+   "address": "9PrLUy6HjLx5dT4SSturD2153r7z8TuqUmfCptzqRXi1",
+   "reserve_in_usd": 1394.8561,
+   "volume_h24_usd": 1359.0951188195
+  },
+  {
+   "address": "A3Xuf8QWtADZAxENwNYyXLexEvwAwbM6ypMzc7dXTuFP",
+   "reserve_in_usd": 1398.332,
+   "volume_h24_usd": 308.471834804
+  },
+  {
+   "address": "AzcPZHwiuQjttJasAGjFc4HZ6zgZ2AMyXLgDJbBg9iv1",
+   "reserve_in_usd": 2576.2244,
+   "volume_h24_usd": 48.8975442348
+  },
+  {
+   "address": "2CKsZsaPR5yCieB5pXRMVXqd8m4r3g2GXNNBcAsnGjKn",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187431372
+  },
+  {
+   "address": "GH7qdcBtzuRod56f5ong7fNXckR8P8aMZK7cqsqvMS4P",
+   "reserve_in_usd": 162.9624,
+   "volume_h24_usd": 1173.5173199462
+  },
+  {
+   "address": "13sC2C1kBRS9RJnjTfBgpEQpx5NcCPtsJXTfmV6gUgH9",
+   "reserve_in_usd": 1384.4377,
+   "volume_h24_usd": 12.4033648613
+  },
+  {
+   "address": "8VTyS3UadH5v22NoJ5MeNawTRvMGTgJndLe8UkxRhUZW",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187431372
+  },
+  {
+   "address": "sGKNFdMEv3as2s9HrvvGmKsqknWbq2t4Gqac6zHj7hq",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187431372
+  },
+  {
+   "address": "8S9ECiVAUAbQHHtq8E6nZGx1P7a8USg4t5kt2RCyvi3H",
+   "reserve_in_usd": 1405.543,
+   "volume_h24_usd": 783.7512383123
+  },
+  {
+   "address": "EwFhgimpRXfwkXRGK5EpxLRQ68AScmoFmbaqSrE1Pxgy",
+   "reserve_in_usd": 121.326,
+   "volume_h24_usd": 35.6798550845
+  },
+  {
+   "address": "67HkVjeUHXgqbqnAiK1eaekT5av7yG7JsEBcWV3NEB4a",
+   "reserve_in_usd": 197.2828,
+   "volume_h24_usd": 837.6300877873
+  },
+  {
+   "address": "3ZZHDEXPaZ7eJyYQ9X7tmqLWryHGN9zZeDFY8KcyaDsy",
+   "reserve_in_usd": 10.7243,
+   "volume_h24_usd": 176.8098429264
+  },
+  {
+   "address": "CDePKLBim3L7Uhk8afg9St9i3NoGKNfv3vH9euCd4dMn",
+   "reserve_in_usd": 1958.6327,
+   "volume_h24_usd": 31.3970978751
+  },
+  {
+   "address": "4msMvGn9fWoazGRXpXhKZubMqnzDhwg9aFf4W9KFu61w",
+   "reserve_in_usd": 1390.0558,
+   "volume_h24_usd": 1242.1035072198
+  },
+  {
+   "address": "61yMZoXJcdcdErBPQUDkGDJGeACZJT5LLYyy7A7Sx2Xv",
+   "reserve_in_usd": 1583.0313,
+   "volume_h24_usd": 67.8989619957
+  },
+  {
+   "address": "5k4UpzxHP1tKz2FWSDq1MuBLY5TfmFutUMZJwS3wHz4k",
+   "reserve_in_usd": 2.859,
+   "volume_h24_usd": 1273.007545244
+  },
+  {
+   "address": "387Cr2GaTwLek1FRybrKKFh4W9XNbcUB9WEEcviyC6FJ",
+   "reserve_in_usd": 1139.1201,
+   "volume_h24_usd": 29.8517105724
+  },
+  {
+   "address": "9dWCk6vUYVAMdbPE5anozhwmDbXKuBhhfSye2nBpXKBt",
+   "reserve_in_usd": 2312.03,
+   "volume_h24_usd": 256.9223487217
+  },
+  {
+   "address": "25zKCDJu3vJKjVrfguvhsFV2FD19naU2BvfuY3zL6b5G",
+   "reserve_in_usd": 0.0,
+   "volume_h24_usd": 2458.2194065932
+  },
+  {
+   "address": "EBfwZHtkoCYik9QhEUvbV7PphZvMY9tdU5mQfiJSCpVa",
+   "reserve_in_usd": 2579.976,
+   "volume_h24_usd": 331.3614695215
+  },
+  {
+   "address": "FkLqBKDzTKVRopFLEXfU9iu7CqQ1cRmnVNBFfDGLUEn3",
+   "reserve_in_usd": 0.0062,
+   "volume_h24_usd": 23127.874639363
+  },
+  {
+   "address": "FrabPuLLuapsrrhUM9W2wuL4i2G7gywExKWnUo2r1WqL",
+   "reserve_in_usd": 205.841,
+   "volume_h24_usd": 83.5772730669
+  },
+  {
+   "address": "E3MyRjEdvDS4o2zZt5uo1Ve6jDAMPySVPf8EHNvG1GGv",
+   "reserve_in_usd": 1986.6295,
+   "volume_h24_usd": 82.8668294251
+  },
+  {
+   "address": "7zzh6xiEFqGCGU2ejEkze3srcgfegdVYijqgXoz591wb",
+   "reserve_in_usd": 0.0,
+   "volume_h24_usd": 899.6192816952
+  },
+  {
+   "address": "hpUw9hF6AFTPnXKUEGLVsvAV6Z3HE6YsEuLjpDXVYqL",
+   "reserve_in_usd": 0.0,
+   "volume_h24_usd": 704.6822414709
+  },
+  {
+   "address": "H9YYbYwxUUrn3mTbL8Py3tx1yUsSL4WB4qeVXjq3gJx1",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187677988
+  },
+  {
+   "address": "82UqTKbzoCP55YoASA7tqPsLZHZzqq6RS84zyEN8G4cA",
+   "reserve_in_usd": 1384.1817,
+   "volume_h24_usd": 0.01187677987
+  },
+  {
+   "address": "FtZRoo9jRskUwBNHkeKACPEeTZh4mH1r4DLXbDzp4MJ2",
+   "reserve_in_usd": 1384.2129,
+   "volume_h24_usd": 0.01187677892
+  },
+  {
+   "address": "Bt2g68ZJeJTwePqPBH9LkkEdiExjYN2juV7TjR4riExB",
+   "reserve_in_usd": 71.9679,
+   "volume_h24_usd": 1514.2571789638
+  },
+  {
+   "address": "GTbDAGRn2RGkyJRWLKT5xL5JbcE1pw9HmkMKF3ocvuSV",
+   "reserve_in_usd": 158.5678,
+   "volume_h24_usd": 70.5741271067
+  },
+  {
+   "address": "CEXUZHkn1Gy7YdmhbDm5HL1rAUGv9JJGyCbLzo58A1oy",
+   "reserve_in_usd": 795.4234,
+   "volume_h24_usd": 221.3528044112
+  },
+  {
+   "address": "HBErxK33b3gPiujmATpyUAd52uXcU8YBCsSUPxzUV3y9",
+   "reserve_in_usd": 1235.8826,
+   "volume_h24_usd": 2666.9506653164
+  },
+  {
+   "address": "HoW7Vjkw7m7d4YBRBumEMwijSKDhHpnCrJsk7ZWtWqXn",
+   "reserve_in_usd": 1.0612,
+   "volume_h24_usd": 79.0971324359
+  },
+  {
+   "address": "5msqz2PE2hZHCDTkYwgZfTmYFRUJCoW1scBuGbfjYChz",
+   "reserve_in_usd": 21889.222,
+   "volume_h24_usd": 2794005.60390134
+  },
+  {
+   "address": "HaACgKoN4cu9yi3BW7vDeTP7GMYk9GRRu3zcAKAqwc22",
+   "reserve_in_usd": 1276.2272,
+   "volume_h24_usd": 63654.2081361204
+  },
+  {
+   "address": "SwXRqtT7AwkwfVJSrHKcXXbeHY8GX9J89Ciqyb2aSp8",
+   "reserve_in_usd": 40632.035,
+   "volume_h24_usd": 1788281.2686316
+  },
+  {
+   "address": "6R3wjhxwxJdnEyyaAUoasxkkWXvPpDXtk3ihvQoDioTR",
+   "reserve_in_usd": 1362.309,
+   "volume_h24_usd": 1019412.87638003
+  },
+  {
+   "address": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
+   "reserve_in_usd": 16875.5438,
+   "volume_h24_usd": 3009891.85911732
+  },
+  {
+   "address": "FEq9XFfa5FHq3oEJbaT7mYjtRu6fe9pJ8T3q6B33dzG5",
+   "reserve_in_usd": 1413.4069,
+   "volume_h24_usd": 824284.736463755
+  },
+  {
+   "address": "HCJQeigNKtXYAhtaTUnBQVdhePZcJ923xT1yijvhFVad",
+   "reserve_in_usd": 55436.2634,
+   "volume_h24_usd": 2919656.55065189
+  },
+  {
+   "address": "DGfsUNrR19yXhqfDEwh8M4fpSj7o5Q3gMWrnY1RpTotJ",
+   "reserve_in_usd": 1259.2291,
+   "volume_h24_usd": 52483.3495820142
+  },
+  {
+   "address": "3qXi2fifHb5emRtTMufMTaaNRD6q1Hs9cCRc5Pwy4CxC",
+   "reserve_in_usd": 1239.2461,
+   "volume_h24_usd": 64927.8899518097
+  },
+  {
+   "address": "ArsSEdX1AWsu2cR51F4RHTcg45MPowLEuoqHmFHpDtwW",
+   "reserve_in_usd": 0.0312,
+   "volume_h24_usd": 32350193.0785225
+  },
+  {
+   "address": "7NTGdCsAUnsqQ9CusprttVbL8o4KbZE8CeGjLTRx3Ts8",
+   "reserve_in_usd": 0.0063,
+   "volume_h24_usd": 2093882.14336211
+  },
+  {
+   "address": "6MEWV2akjDhRUD5kW6DcSLLo8CciZz5pYYmMnJgfCUuF",
+   "reserve_in_usd": 6.845401834e-07,
+   "volume_h24_usd": 10632498.3536353
+  },
+  {
+   "address": "HjHDCTfKaprF6HrQqxM4wRbcu7uR2CpXnQbfYLoSSKVQ",
+   "reserve_in_usd": 9.341220535e-07,
+   "volume_h24_usd": 16268831.513912
+  },
+  {
+   "address": "6M831N7azxdkmGMhuA7wG1qGUoXQYo62qLKbMn3Hvsas",
+   "reserve_in_usd": 2047.4479,
+   "volume_h24_usd": 2162481.38588534
+  },
+  {
+   "address": "4UzHazmR9uqqUFzEuiyZpF1wpeumYTR2t9a9WFHJG7D8",
+   "reserve_in_usd": 0.001206638728,
+   "volume_h24_usd": 18654980.9232014
+  },
+  {
+   "address": "BVBHBmbzntHDGk1cZPBUYoKj6M7ea94MQwixzqJHVtBa",
+   "reserve_in_usd": 1272.5733,
+   "volume_h24_usd": 171321.855433089
+  },
+  {
+   "address": "86rSaF9uYKsj8SUxfcEYfpMWWneyE78noae3ppngEov2",
+   "reserve_in_usd": 1225.0804,
+   "volume_h24_usd": 59860.0433298765
+  },
+  {
+   "address": "CVRvmpvfB7FzE9RNtVrKb1XJzmEXew6NVaxKHyJh16RW",
+   "reserve_in_usd": 1239.7624,
+   "volume_h24_usd": 91886.7024594777
+  },
+  {
+   "address": "7e39s1Q56guVJo9eG5ZfSjH6uE7cxpjJhrsg1WWHhFEF",
+   "reserve_in_usd": 1.55192668527596e-06,
+   "volume_h24_usd": 21376641.2718884
+  },
+  {
+   "address": "HScgBbVaEZBgWazVHDWvetocEXg3egeSSEpA5AoLLVT7",
+   "reserve_in_usd": 1.584667888e-06,
+   "volume_h24_usd": 12584050.1477908
+  },
+  {
+   "address": "9C1bausMjEUD37CUkiszhzKVXp3cwqDM4QR6k8s7PobW",
+   "reserve_in_usd": 0.001200973343,
+   "volume_h24_usd": 16916370.8602365
+  },
+  {
+   "address": "DFPjJ4pK5WHkMmBPKiovqrbTG1kg4yCc7sonrBnN9D3V",
+   "reserve_in_usd": 0.001217523469,
+   "volume_h24_usd": 41647720.5300885
+  },
+  {
+   "address": "9TWnBRWYDry6YLSaGGVodzgZGDpXPWHMyFkKWVRaBMLD",
+   "reserve_in_usd": 0.0063,
+   "volume_h24_usd": 2042198.64311865
+  },
+  {
+   "address": "BYEdLiTXmcwe5CpGjbak2HrAGh8UchyGy3S4ifzahbPk",
+   "reserve_in_usd": 10936.9438,
+   "volume_h24_usd": 1853937.26476129
+  },
+  {
+   "address": "3WUk63KEWzkBPDsGdV9msGvJq8ADwZ4N7BL8utm9xk4L",
+   "reserve_in_usd": 7.86419962531453e-07,
+   "volume_h24_usd": 13829498.5217345
+  },
+  {
+   "address": "GbQkCTVMKLjNA73Haf2bjcxhFuuff7DNHe2veWJ1H7wn",
+   "reserve_in_usd": 1222.4838,
+   "volume_h24_usd": 40524.5191669326
+  },
+  {
+   "address": "D4ND7newe1zSaFynx7twW7mUK9QNb5tUwi6473oUVeFF",
+   "reserve_in_usd": 0.0002142978199,
+   "volume_h24_usd": 6662739.27891798
+  },
+  {
+   "address": "5AahMXzkrP2yYbvHe1ZcNc5yfa8NnKBrEmsaDa5ESyF7",
+   "reserve_in_usd": 0.0005667547852,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "5G7ZkgVRMAfqwdSfwJP9qjYT1q1eqHkA9qQRnHH5HqnA",
+   "reserve_in_usd": 0.001179078698,
+   "volume_h24_usd": 4359321.80629268
+  },
+  {
+   "address": "4vXMVkhWz3hFfNQEox4aC5MKkRRJJNnQKeeC6dkfeTa5",
+   "reserve_in_usd": 7.83013238742578e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "GpwLMDnvbAcj5N743fD7J5ejS5X2PzPPZXmasMQ1WWmg",
+   "reserve_in_usd": 7.061694141e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "7mwMQUMHRTryD2RDoF7eroXyikiHPei4Jtsgx4XcG3Zo",
+   "reserve_in_usd": 7.842941192e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "CqmfH5VKwQdokZCHjDpqLS6Kpy1m2q4RYBAyRRcZpQEA",
+   "reserve_in_usd": 6.778136813e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "D5E5HDh4DS9q5UC3RjSNTEq5NKNAbsLCm3R5rr5RSkmL",
+   "reserve_in_usd": 0.1873,
+   "volume_h24_usd": 5158512.2393401
+  },
+  {
+   "address": "Ana8WQqF8N2scCpykyjDHd5R6fTH9KQrydJrpnUdL3kA",
+   "reserve_in_usd": 1296.68,
+   "volume_h24_usd": 4.8172271279
+  },
+  {
+   "address": "53MceE73xv3hmDvJMYh2qAqZPx6fdv7JcJ5mL6r28fc3",
+   "reserve_in_usd": 7.047465039e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "2zxdJf35pxRRHWANdaV7qbi6xFpsw8cuN86oQzXFrKK8",
+   "reserve_in_usd": 1742.1923,
+   "volume_h24_usd": 211545.451751005
+  },
+  {
+   "address": "51oVVNmsRgf5X9w3K3TtNQbET6n82tnqHg7HnWjPgntG",
+   "reserve_in_usd": 0.0062,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "ENvGx8fwtoimw6LpfJdc9YwQ2sN8TxfytqFPx7BX87o6",
+   "reserve_in_usd": 1596.9621,
+   "volume_h24_usd": 376260.769025396
+  },
+  {
+   "address": "82HZNdkeBwx7sBzLJznAU2g9oeRA94CsDTu7vA3nVocJ",
+   "reserve_in_usd": 190941.2484,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "79dMtnWcUh7xZfDdMQZQtmkaAEshufonHUbyjkwpZ6dH",
+   "reserve_in_usd": 1.299635623e-06,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "JBzgdCWBVGd7R9RTXAghxDgqghyjr6mdKT3Fmfozw79Y",
+   "reserve_in_usd": 6.647084901e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "3jTHQKKxiK2MKQfrTSDxm9BYXkA2fRP7HBu6w2QBrczT",
+   "reserve_in_usd": 0.0002020912061,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "DrLFqmxjj2ELbPqKiQgCUN5P61GmCX23Y8NNEGWrtAJZ",
+   "reserve_in_usd": 1284.1846,
+   "volume_h24_usd": 162103.440534118
+  },
+  {
+   "address": "3P5HyiyUMdu6dXuwEPyZwJPsK57uSuHShdbgCdQtDvDf",
+   "reserve_in_usd": 142961.5523,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "7cHQ9M2WHuWRkWL6T1XQgyikN7Y55fzgCE515j3U8Hq",
+   "reserve_in_usd": 1289.2671,
+   "volume_h24_usd": 81028.9171835982
+  },
+  {
+   "address": "NHPBcsPXtqVJ9bapm9U4meaKweX86uryxyaBM1qG3Yp",
+   "reserve_in_usd": 1530.2047,
+   "volume_h24_usd": 176530.907852475
+  },
+  {
+   "address": "BkCEBZcZSvRz4aZFTpQSHq6op69QELrKYmynrwg8bEUU",
+   "reserve_in_usd": 1235.2393,
+   "volume_h24_usd": 95549.3356725099
+  },
+  {
+   "address": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
+   "reserve_in_usd": 9946.8857,
+   "volume_h24_usd": 188643.722000482
+  },
+  {
+   "address": "FKiYDzerNt2LELhkkeuYETk6f72Y3NBxLECdWd9uJf3q",
+   "reserve_in_usd": 1257.9039,
+   "volume_h24_usd": 0.02179850026
+  },
+  {
+   "address": "5ZrNpAXSR2NoqKga4FcSmTw3SiJosoXzkbbNMKm3gpe3",
+   "reserve_in_usd": 2.41364346e-06,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk",
+   "reserve_in_usd": 1552143.9304,
+   "volume_h24_usd": 914586.75581675
+  },
+  {
+   "address": "Di7aTseBoaTtjvGudNDgypH9AvWq4Qzd9CF3XoRPma3Y",
+   "reserve_in_usd": 1396.2443,
+   "volume_h24_usd": 3.0975028037
+  },
+  {
+   "address": "5tSTeHpMyz9fH4wttZ74YvNggwicVCBrgC5WdfGFUzAV",
+   "reserve_in_usd": 1499.6081,
+   "volume_h24_usd": 69.4898314807
+  },
+  {
+   "address": "2WyTD6mCdQ6dx4hDLgPXJrFoKJE1Tw382hvmtC6KyQSs",
+   "reserve_in_usd": 7.789498107e-07,
+   "volume_h24_usd": 0.0
+  },
+  {
+   "address": "DFfnWcFnkrM5JyDRmeuCWA5agjFiy2grRv1HnEcJu8ae",
+   "reserve_in_usd": 0.025,
+   "volume_h24_usd": 68.5492580646
+  },
+  {
+   "address": "7nQHYtcjCLmWPoMp7fzjiZK4uHMVbWfRDQ7grM1tLZfG",
+   "reserve_in_usd": 1433.2715,
+   "volume_h24_usd": 172420.754657544
+  },
+  {
+   "address": "9Z9Ao7uCY9wwZNeiQdL6hgPDR46ytURcRgGHGe3Bb4K",
+   "reserve_in_usd": 1002177.2157,
+   "volume_h24_usd": 264766.981279056
+  },
+  {
+   "address": "BvFNF636vwLMjyC3Fzv8s9aeS5hEDgkew2QqCBYgFwDa",
+   "reserve_in_usd": 704444.4074,
+   "volume_h24_usd": 177785.611322092
+  },
+  {
+   "address": "7vJUojJbgwuKXm41MYarBznfGKJV1qJiBMn3Dp2jRbBJ",
+   "reserve_in_usd": 4643309.2582,
+   "volume_h24_usd": 472616.402104115
+  },
+  {
+   "address": "Q4bbgbn7KZ7jYa5YQ1BGo4UE7LzPF5KyUToJqEihsFq",
+   "reserve_in_usd": 1178278.217,
+   "volume_h24_usd": 697432.834057444
+  },
+  {
+   "address": "J7A6wcRiXyA2CDmL9M4xV4NCyARwUuPtWnVGNaToJyZh",
+   "reserve_in_usd": 686425.0856,
+   "volume_h24_usd": 326179.944497998
+  },
+  {
+   "address": "EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k",
+   "reserve_in_usd": 2448.3817,
+   "volume_h24_usd": 366038.075941834
+  },
+  {
+   "address": "BNutVUT5nywxJAFM14H9TcJgfXw7kWpQoybURtAwrAcK",
+   "reserve_in_usd": 1141.1085,
+   "volume_h24_usd": 422437.515067103
+  },
+  {
+   "address": "AxUoLjciEgQKoqQmN5WUVPD37XcCQnGRvhyhu1BiMmrZ",
+   "reserve_in_usd": 1121.0154,
+   "volume_h24_usd": 44700.2534958635
+  },
+  {
+   "address": "9qbTeg5Vqx84KE2qath4QJJT3Nt3sdr7Zuz9qkdNPo9U",
+   "reserve_in_usd": 2794.23,
+   "volume_h24_usd": 128818.231903803
+  },
+  {
+   "address": "GrgDKWHSkkzpF1Y3jBV5FFNEG82jSiF5iSPsU38KQ9vD",
+   "reserve_in_usd": 1431.0467,
+   "volume_h24_usd": 223901.276763517
+  },
+  {
+   "address": "CahBYBuY5t1f1rBqrHLNkzJjmEeDjHhrmBCtbtmVwEum",
+   "reserve_in_usd": 10906.8124,
+   "volume_h24_usd": 185726.260501369
+  },
+  {
+   "address": "J7SLUMCEDcFBZiXsJs2LzxNMhsW7Na4ywKEVLqyVhqvi",
+   "reserve_in_usd": 35475.6675,
+   "volume_h24_usd": 809702.342778066
+  },
+  {
+   "address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+   "reserve_in_usd": 44478.8293,
+   "volume_h24_usd": 44155.6611848291
+  },
+  {
+   "address": "BJ95wP5e4RmLJVcGd1KCG2L8k4tsSCQuik9DhBTGaGwv",
+   "reserve_in_usd": 160753.3797,
+   "volume_h24_usd": 21663.5516729912
+  },
+  {
+   "address": "4RLTAZp37cxrx1Lj5fo1gZn6vWf9PoS8CWVMMBbJBubR",
+   "reserve_in_usd": 24583.8929,
+   "volume_h24_usd": 16400.0965875749
+  },
+  {
+   "address": "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX",
+   "reserve_in_usd": 32592.1164,
+   "volume_h24_usd": 12037.9321368109
+  },
+  {
+   "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+   "reserve_in_usd": 691019.1357,
+   "volume_h24_usd": 21071238.5627115
+  },
+  {
+   "address": "97U63t3nNboovws4FXwFxLwJzgJPrjHntQUppqR1mEFD",
+   "reserve_in_usd": 56078.0044,
+   "volume_h24_usd": 774350.401213416
+  },
+  {
+   "address": "4XhCWxdmoRrUX4Kde4RQ2bmWWgNLur5DQJn9Jzt8pN3e",
+   "reserve_in_usd": 25767.3226,
+   "volume_h24_usd": 1108030.76167767
+  },
+  {
+   "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+   "reserve_in_usd": 2342278.9041,
+   "volume_h24_usd": 4067233.80067577
+  },
+  {
+   "address": "DyzGYEhdgSn5EEUt4XXviavZ7v7SV2YGrYV8HX3Aw5XT",
+   "reserve_in_usd": 24443.5649,
+   "volume_h24_usd": 139781.184221371
+  },
+  {
+   "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+   "reserve_in_usd": 1088134.6965,
+   "volume_h24_usd": 12008346.6377475
+  },
+  {
+   "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+   "reserve_in_usd": 178510.4963,
+   "volume_h24_usd": 2650193.90084291
+  },
+  {
+   "address": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
+   "reserve_in_usd": 592806.8559,
+   "volume_h24_usd": 4785765.15615063
+  },
+  {
+   "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+   "reserve_in_usd": 145323.1349,
+   "volume_h24_usd": 7369746.49486063
+  },
+  {
+   "address": "83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d",
+   "reserve_in_usd": 20927.7395,
+   "volume_h24_usd": 892039.877594565
+  },
+  {
+   "address": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+   "reserve_in_usd": 515550.3537,
+   "volume_h24_usd": 1015803.75976165
+  },
+  {
+   "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+   "reserve_in_usd": 14926569.1861,
+   "volume_h24_usd": 74686325.2503208
+  },
+  {
+   "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+   "reserve_in_usd": 1315951.5186,
+   "volume_h24_usd": 6305404.11109156
+  },
+  {
+   "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+   "reserve_in_usd": 287396.1386,
+   "volume_h24_usd": 230489.286664164
+  },
+  {
+   "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+   "reserve_in_usd": 5209843.5722,
+   "volume_h24_usd": 13904289.2547709
+  },
+  {
+   "address": "5YPxToTobawvkbn5rkWKYDhZqHf5v6LAtRLNPGiq6U2A",
+   "reserve_in_usd": 20889.8468,
+   "volume_h24_usd": 280053.240831827
+  },
+  {
+   "address": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
+   "reserve_in_usd": 246223.249,
+   "volume_h24_usd": 785415.610945382
+  },
+  {
+   "address": "FpCMFDFGYotvufJ7HrFHsWEiiQCGbkLCtwHiDnh7o28Q",
+   "reserve_in_usd": 106591.5332,
+   "volume_h24_usd": 288634.109023505
+  },
+  {
+   "address": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+   "reserve_in_usd": 102123.7111,
+   "volume_h24_usd": 13294721.2716146
+  },
+  {
+   "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+   "reserve_in_usd": 9878447.8962,
+   "volume_h24_usd": 2064863.86725752
+  },
+  {
+   "address": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+   "reserve_in_usd": 3041543.985,
+   "volume_h24_usd": 14035907.0137774
+  },
+  {
+   "address": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1",
+   "reserve_in_usd": 1510804.2786,
+   "volume_h24_usd": 678036.510133613
+  },
+  {
+   "address": "BofA2ViUSudPBTUms2KRuG6AHNeMawjNfwqTJDgx5BKW",
+   "reserve_in_usd": 1986437.6127,
+   "volume_h24_usd": 1666532.59583534
+  },
+  {
+   "address": "E1XDrrALLZJuzicaw7xBfQeSsFCWsZ6tY3dthWuB7GiU",
+   "reserve_in_usd": null,
+   "volume_h24_usd": 4194703.11682773
+  },
+  {
+   "address": "8sjV1AqBFvFuADBCQHhotaRq5DFFYSjjg1jMyVWMqXvZ",
+   "reserve_in_usd": null,
+   "volume_h24_usd": 6331339.30479152
+  },
+  {
+   "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+   "reserve_in_usd": 82393.9429,
+   "volume_h24_usd": 1533002.77025031
+  },
+  {
+   "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+   "reserve_in_usd": 1037351.4283,
+   "volume_h24_usd": 7796848.637232
+  }
+ ]
+}
