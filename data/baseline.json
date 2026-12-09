@@ -1,0 +1,13 @@
+{
+ "baseline_wib": "2026-12-09T07:44:26.811565+07:00",
+ "baseline_counts": {
+  "0-24h": 154,
+  "1-7d": 15,
+  "7-30d": 5,
+  "30d+": 26
+ },
+ "tracked_addresses": 200,
+ "tracked_addresses_sha256_sorted": "885a66c6695c0b94a9bf95dcd304b77d86a614affe0c0162cd4e8b66ac1cfcc8",
+ "source": "Day-1 baseline snapshot 9 Dec 2026 07:44 WIB (new_pools 1-5 + pools 1-5, keyless GeckoTerminal), 200 pools deduped by address",
+ "note": "Immutable day-1 manifest. snapshot.py reads this file and never rewrites it; scheduled runs only append dated archives and refresh data/snapshot.json."
+}

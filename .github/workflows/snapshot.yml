@@ -1,0 +1,53 @@
+name: Snapshot Solana pools
+
+# Runs every 6 hours during the hackathon window (9-15 Dec 2026).
+# The CoinGecko API key lives ONLY in the COINGECKO_API_KEY Actions secret.
+# Without the secret the script falls back to the keyless public API.
+# Never commit a real key anywhere in this repository.
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run snapshot (Analyst megafilter if secret exists, else keyless)
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: python3 scripts/snapshot.py
+
+      - name: Guard — fail if anything key-shaped leaked into data output
+        run: |
+          if grep -RInE 'CG-[A-Za-z0-9_-]{16,}|x-cg-(pro|demo)-api-key: *[A-Za-z0-9]' data/ index.html app.js README.md 2>/dev/null; then
+            echo "Possible API key material found in output — aborting commit."
+            exit 1
+          fi
+          echo "No key material in output."
+
+      - name: Commit refreshed snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json data/archive/
+          if git diff --cached --quiet; then
+            echo "No snapshot changes."
+          else
+            git commit -m "data: scheduled Solana pool snapshot"
+            git push
+          fi

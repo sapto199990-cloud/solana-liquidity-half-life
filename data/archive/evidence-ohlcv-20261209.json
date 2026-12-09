@@ -1,0 +1,58 @@
+{
+ "fetched_at_wib": "2026-12-09T08:41:17.255236+07:00",
+ "endpoint": "GET /networks/solana/pools/{address}/ohlcv/hour?aggregate=1&limit=100 (keyless GeckoTerminal)",
+ "pools": [
+  {
+   "address": "7vJUojJbgwuKXm41MYarBznfGKJV1qJiBMn3Dp2jRbBJ",
+   "name": "UBF / SOL",
+   "dex": "pumpswap",
+   "age_hours_at_baseline": 31.94,
+   "reserve_in_usd_at_baseline": 4182951.4765,
+   "status": "ok",
+   "candles": 32,
+   "first_candle": [
+    1796659200,
+    2.510377671255416e-05,
+    3.133046881051499,
+    2.510377671255416e-05,
+    3.1305927018233715,
+    1817242.662767408
+   ],
+   "last_candle": [
+    1796778000,
+    4.122316494635966,
+    4.214286722571595,
+    4.1194240632306975,
+    4.2111680880482085,
+    25508.80860069497
+   ],
+   "candle_fields": "[timestamp, open, high, low, close, volume]"
+  },
+  {
+   "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+   "name": "SOL / USDC",
+   "dex": "orca",
+   "age_hours_at_baseline": 5328.74,
+   "reserve_in_usd_at_baseline": 14593343.2547,
+   "status": "ok",
+   "candles": 100,
+   "first_candle": [
+    1796421600,
+    60.63120245966132,
+    61.070645424080894,
+    52.971818032391894,
+    56.19662545154572,
+    39975360.15557702
+   ],
+   "last_candle": [
+    1796778000,
+    59.942858977362384,
+    60.1009272922701,
+    59.694037019376395,
+    59.831185220541336,
+    1407572.4333610833
+   ],
+   "candle_fields": "[timestamp, open, high, low, close, volume]"
+  }
+ ]
+}

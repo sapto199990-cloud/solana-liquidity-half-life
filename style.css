@@ -1,0 +1,45 @@
+:root{
+  --bg:#0b1020; --card:#121a30; --card2:#0e1528; --ink:#e8edf7; --muted:#9fb0cc;
+  --accent:#14f195; --accent2:#9945ff; --warn:#ffb454; --bad:#ff6b6b; --line:#243152;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.site-header{padding:44px 0 8px;background:radial-gradient(900px 300px at 20% -50px,rgba(153,69,255,.35),transparent),radial-gradient(700px 260px at 85% -40px,rgba(20,241,149,.22),transparent)}
+.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;margin:0}
+h1{font-size:2.4rem;margin:.2em 0 .15em}
+.tagline{color:var(--muted);max-width:44em;margin:.2em 0}
+.meta-line{color:var(--muted);font-size:.9rem}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+.tabs a{color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--card2)}
+.tabs a:hover{border-color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:20px 0}
+h2{margin-top:0}
+.chart svg{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600}
+.note{color:var(--muted);font-size:.9rem}
+.attribution{color:var(--muted);font-size:.82rem;margin-bottom:0}
+code{background:var(--card2);padding:1px 5px;border-radius:5px}
+.xray-controls{display:flex;gap:10px;flex-wrap:wrap}
+.xray-controls input{flex:1 1 340px;background:var(--card2);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:11px 12px;font-size:.95rem}
+button{background:var(--accent);color:#06281a;border:0;border-radius:10px;padding:11px 16px;font-weight:650;cursor:pointer}
+button.secondary{background:var(--card2);color:var(--ink);border:1px solid var(--line)}
+button:hover{filter:brightness(1.07)}
+.xray-examples{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.xray-examples button{background:var(--card2);color:var(--ink);border:1px solid var(--line);font-weight:500;padding:7px 11px}
+.xray-result{margin-top:14px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:16px}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.metric .k{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.metric .v{font-size:1.15rem;font-weight:700;margin-top:2px}
+.verdict{display:inline-block;border-radius:999px;padding:3px 12px;font-weight:700}
+.verdict.deep{background:rgba(20,241,149,.18);color:var(--accent)}
+.verdict.thin{background:rgba(255,180,84,.18);color:var(--warn)}
+.verdict.ghost{background:rgba(255,107,107,.18);color:var(--bad)}
+.receipt-tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.site-footer{color:var(--muted);font-size:.88rem;padding:10px 20px 40px}
+.sample-banner{background:#5a3b00;color:#ffe1a8;border:1px solid var(--warn);border-radius:10px;padding:10px 14px;font-weight:700}
+body.embed .site-header,body.embed .site-footer,body.embed #survival,body.embed #dex,body.embed #methodology{display:none}

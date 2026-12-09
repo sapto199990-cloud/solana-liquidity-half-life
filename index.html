@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Liquidity Half-Life — How long does long-tail liquidity survive?</title>
+<meta name="description" content="Cohort survival curves for Solana liquidity pools, DEX breakdown, and a Pool X-Ray. Data: CoinGecko API.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Long Tail · Analytics, Data &amp; Media with CoinGecko Data</p>
+    <h1>Solana Liquidity Half-Life</h1>
+    <p class="tagline">How long does long-tail liquidity actually survive? Price charts show <em>now</em>. This tool measures <em>how long the exit door stays open</em>.</p>
+    <p class="meta-line" id="snapshot-meta">Loading snapshot…</p>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#survival">Survival curves</a>
+      <a href="#dex">DEX breakdown</a>
+      <a href="#xray">Pool X-Ray</a>
+      <a href="#methodology">Methodology</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="survival" class="card">
+    <h2>Cohort survival curves</h2>
+    <p>Solana pools grouped by age. Each line is the share of pools in that age cohort whose reserve is still at or above a threshold — the closest cross-sectional read on "is the liquidity still there?". The same 200 day-1 pool addresses are re-read every day from 9–15 Dec, so by submission this page also carries a true longitudinal decay curve for one tracked cohort.</p>
+    <div id="survival-chart" class="chart" role="img" aria-label="Survival chart: percent of pools above reserve thresholds by age cohort"></div>
+    <div id="survival-table"></div>
+    <p class="note" id="survival-note"></p>
+    <p class="attribution">Data: CoinGecko API</p>
+  </section>
+
+  <section id="dex" class="card">
+    <h2>DEX breakdown</h2>
+    <p>Which venues produce pools that keep their depth? Bars show the share of each DEX's pools in the day-1 sample still holding at least $10,000 of reserve, with sample sizes printed — small-n venues are labelled, not hidden.</p>
+    <div id="dex-chart" class="chart" role="img" aria-label="Bar chart: percent of pools per DEX with reserve at least 10000 dollars"></div>
+    <div id="dex-table"></div>
+    <p class="attribution">Data: CoinGecko API</p>
+  </section>
+
+  <section id="xray" class="card">
+    <h2>Pool X-Ray</h2>
+    <p>Paste a Solana pool address (or pick a live example from the day-1 sample) to see its age, reserve, 24h churn (volume ÷ reserve), where its reserve sits inside its own age cohort, and a transparent verdict.</p>
+    <div class="xray-controls">
+      <input id="pool-input" type="text" placeholder="Solana pool address, e.g. from geckoterminal.com" autocomplete="off" spellcheck="false">
+      <button id="pool-go" type="button">X-Ray this pool</button>
+    </div>
+    <div class="xray-examples" id="pool-examples"></div>
+    <p class="note">Verdict thresholds (published, no black box): <strong>Deep</strong> reserve ≥ $50,000 · <strong>Thin</strong> $10,000–$50,000 · <strong>Ghost</strong> &lt; $10,000. Live lookups use the keyless public GeckoTerminal API with a local cache and a polite request pace; if the public limit is hit, the last snapshot cohort context is still shown.</p>
+    <div id="xray-result" class="xray-result" hidden></div>
+    <div id="receipt-tools" class="receipt-tools" hidden>
+      <button id="receipt-png" type="button">Download Liquidity Receipt (PNG 1200×675)</button>
+      <button id="receipt-copy" type="button">Copy share text</button>
+      <button id="embed-copy" type="button">Copy embed snippet</button>
+      <p class="note" id="receipt-status"></p>
+    </div>
+    <p class="attribution">Data: CoinGecko API</p>
+  </section>
+
+  <section id="methodology" class="card">
+    <h2>Methodology — read this before quoting a number</h2>
+    <ul>
+      <li><strong>What is measured.</strong> Reserve in USD per pool (CoinGecko/GeckoTerminal onchain data), grouped into age cohorts 0–24h, 1–7d, 7–30d, 30d+. "Survival" here means the pool's reserve is still at or above $1,000 / $10,000 / $50,000 at snapshot time.</li>
+      <li><strong>Day-1 sample (9 Dec 2026, 07:44 WIB).</strong> 200 Solana pools: <code>new_pools</code> pages 1–5 (youngest pools) plus <code>pools</code> pages 1–5 (most active), deduplicated by address, via the keyless public API. A deep-paging extension the same morning added older pages to thicken the middle cohorts; both layers and their sample sizes are printed on this page.</li>
+      <li><strong>Survivorship bias — stated plainly.</strong> Older cohorts only contain pools that still exist and still surface in API listings. Pools that died completely are invisible to a cross-section, so older-cohort survival is an <em>upper bound</em>, not a true survival probability. That is exactly why the tracked cohort matters: the 200 day-1 addresses are re-read daily, including ones whose reserve collapses, so decay is measured on the same pools over time.</li>
+      <li><strong>Thin middle cohorts — and how day 1 fixed them.</strong> The 07:44 keyless baseline was young-heavy (0–24h n=154) and thin in the middle (1–7d n=15, 7–30d n=5). Same-morning deep-paging batches (new_pools/pools to their keyless page-10 cap, trending_pools to page 10, per-DEX listings across 40+ Solana DEXes) raised the merged day-1 sample to 1,263 pools (0–24h n=530, 1–7d n=104, 7–30d n=69, 30d+ n=560), so every cohort clears n=50. Two structural facts still matter: keyless <code>new_pools</code> caps at page 10 and even page 10 is minutes old on Solana, so middle cohorts keyless only come from activity-ranked listings (a survivorship skew the tracked cohort controls for); and broader DEX sampling lowered older-cohort survival versus the first 554-pool cut (30d+ ≥ $10k: 95.5% → 73.6%) because small old pools on minor venues entered the sample — sample composition is part of the measurement and is archived with every snapshot. The Analyst megafilter (age-balanced sampling) replaces this approximation once the complimentary key is active; until then every figure carries its n and raw counts.</li>
+      <li><strong>Tracked-cohort reporting.</strong> Decay is reported paired (returned pools with reserve known at both readings) with numerator/denominator counts, a worst-case lower bound that treats every unpaired pool as dead, per-pool median ratios (all paired and with a ≥ $1k baseline floor), and a TVL-weighted ratio. Pools absent from the API response are "not returned", never silently zero; pools that return with ~$0 reserve are counted separately as collapsed.</li>
+      <li><strong>Percentile context in Pool X-Ray</strong> interpolates the pool's reserve against its age cohort's reserve percentiles (p10–p90) from the latest snapshot. It is a context band, not a prediction.</li>
+      <li><strong>No fabricated data.</strong> Every number on this page comes from a saved snapshot file (<code>data/snapshot.json</code>, regenerated by <code>scripts/snapshot.py</code>). Development placeholders, if any ever appear, are labelled "SAMPLE DATA — development only, not live".</li>
+      <li><strong>Key safety.</strong> The CoinGecko API key never reaches the browser. Scheduled snapshots run server-side (GitHub Actions secret) and publish only the resulting JSON; live X-Ray lookups use the keyless public endpoints.</li>
+    </ul>
+    <p class="attribution">Data: CoinGecko API · Solana onchain pool data via CoinGecko's GeckoTerminal endpoints.</p>
+  </section>
+</main>
+
+<footer class="wrap site-footer">
+  <p>Solana Liquidity Half-Life — built for the CoinGecko × Superteam Long Tail hackathon (Analytics, Data &amp; Media). Data: CoinGecko API. Not financial advice; liquidity can vanish between snapshots.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
