@@ -116,8 +116,18 @@ subject of every chart, verdict, and receipt.
 
 ## Screenshots
 
-TODO before submission (Mon 14 Dec): survival curve, DEX breakdown, Pool
-X-Ray verdict, Liquidity Receipt card — saved under `assets/`.
+Day-1 evening snapshot (9 Dec 2026, 20:15 WIB — 1,283 pools; the live site
+updates every 6 hours, so figures move):
+
+![Cohort survival curves](assets/survival-curves.png)
+
+![DEX breakdown](assets/dex-breakdown.png)
+
+Pool X-Ray below uses the real UBF / SOL pool reading fetched 9 Dec 2026
+20:43 WIB (44 hourly candles); on the live site the same lookup fetches
+current data in the browser.
+
+![Pool X-Ray](assets/pool-xray.png)
 
 ## Repo layout
 
@@ -130,6 +140,7 @@ data/baseline-reserves.json day-1 reserve per tracked address (decay pairing)
 data/tracked-addresses.json 200 day-1 addresses re-read every run
 data/archive/               dated raw snapshots (audit trail)
 scripts/snapshot.py         snapshot builder (megafilter + keyless fallback)
+assets/                     README screenshots (day-1 snapshot)
 .github/workflows/snapshot.yml  6-hourly snapshot job (secret key, keyless fallback)
 .env.example                COINGECKO_API_KEY= (never commit a real key)
 ```

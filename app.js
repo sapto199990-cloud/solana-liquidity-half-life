@@ -39,7 +39,8 @@ function survivalChart(snap) {
   }
   COHORT_ORDER.forEach((c, i) => {
     const n = snap.cohorts[c]?.count ?? 0;
-    g += `<text x="${x(i)}" y="${H - 22}" fill="#e8edf7" font-size="13" text-anchor="middle">${COHORT_LABEL[c]}</text><text x="${x(i)}" y="${H - 6}" fill="#9fb0cc" font-size="11" text-anchor="middle">n=${n}</text>`;
+    const anchor = i === 0 ? "start" : (i === COHORT_ORDER.length - 1 ? "end" : "middle");
+    g += `<text x="${x(i)}" y="${H - 22}" fill="#e8edf7" font-size="13" text-anchor="${anchor}">${COHORT_LABEL[c]}</text><text x="${x(i)}" y="${H - 6}" fill="#9fb0cc" font-size="11" text-anchor="${anchor}">n=${n}</text>`;
   });
   for (const t of THRESHOLDS) {
     const pts = COHORT_ORDER.map((c, i) => [x(i), y(snap.cohorts[c]?.[t.key] ?? 0)]);
@@ -47,7 +48,8 @@ function survivalChart(snap) {
     for (let i = 1; i < pts.length; i++) d += ` H ${pts[i][0]} V ${pts[i][1]}`;
     g += `<path d="${d}" fill="none" stroke="${t.color}" stroke-width="2.5"/>`;
     pts.forEach(([px, py], i) => {
-      g += `<circle cx="${px}" cy="${py}" r="4" fill="${t.color}"/><text x="${px}" y="${py - 9}" fill="${t.color}" font-size="12" text-anchor="middle">${fmtPct(snap.cohorts[COHORT_ORDER[i]]?.[t.key])}</text>`;
+      const anchor = i === 0 ? "start" : (i === pts.length - 1 ? "end" : "middle");
+      g += `<circle cx="${px}" cy="${py}" r="4" fill="${t.color}"/><text x="${px}" y="${py - 9}" fill="${t.color}" font-size="12" text-anchor="${anchor}">${fmtPct(snap.cohorts[COHORT_ORDER[i]]?.[t.key])}</text>`;
     });
   }
   const legend = THRESHOLDS.map((t, i) => `<span style="color:${t.color}">■</span> reserve ${t.label}`).join(" &nbsp; ");
