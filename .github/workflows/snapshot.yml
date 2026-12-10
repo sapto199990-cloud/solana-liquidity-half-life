@@ -7,7 +7,10 @@ name: Snapshot Solana pools
 
 on:
   schedule:
-    - cron: "15 */6 * * *"
+    # Minute 17 (not 15): the first-night :15 slots never fired on GitHub's
+    # side (workflow enabled, no banner, manual runs fine). Re-pushing the
+    # schedule re-registers it; the daily monitor verifies the 13:17 WIB slot.
+    - cron: "17 */6 * * *"
   workflow_dispatch: {}
 
 permissions:
